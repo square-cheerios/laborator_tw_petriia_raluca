@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  --cream: #fffaf5;
+  --paper: #ffffff;
+
+  --sage: #cfe3d4;
+  --sage-dark: #5f7f68;
+
+  --pink: #f3d6df;
+  --pink-dark: #a85f76;
+
+  --lavender: #ddd7f0;
+  --peach: #f5dfcf;
+
+  --text: #3f3a42;
+  --muted: #7b7480;
+
+  --border: #e8e2e6;
+
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--cream);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background:
+    radial-gradient(circle at 10% 10%, rgba(243, 214, 223, 0.55), transparent 28%),
+    radial-gradient(circle at 90% 15%, rgba(207, 227, 212, 0.55), transparent 28%),
+    radial-gradient(circle at 70% 90%, rgba(221, 215, 240, 0.45), transparent 30%),
+    #fffaf5;
+}
