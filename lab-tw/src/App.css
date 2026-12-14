@@ -321,3 +321,288 @@ button:active {
     width: 100%;
   }
 }
+
+.cautare {
+  margin-bottom: 1.2rem;
+}
+
+.cautare input {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #d9d3dc;
+  border-radius: 12px;
+  font: inherit;
+  background: #ffffff;
+  color: var(--text);
+  outline: none;
+}
+
+.cautare input:focus {
+  border-color: #b9cfc0;
+  box-shadow: 0 0 0 4px rgba(207, 227, 212, 0.35);
+}
+
+/* ===== Laboratorul 4 ===== */
+
+.formular {
+  align-items: flex-start;
+}
+
+.camp {
+  flex: 1;
+  min-width: 0;
+}
+
+.camp input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.formular input.invalid {
+  border-color: #d66b7a;
+  background: #fff0f3;
+}
+
+.eroare-camp {
+  margin: 0.35rem 0 0;
+  font-size: 0.82rem;
+  color: #b33a4f;
+}
+
+button:disabled {
+  background: #aaa2b7;
+  cursor: default;
+}
+
+.panou {
+  margin-bottom: 1.4rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d8dbe0;
+  border-radius: 10px;
+}
+
+.panou h2 {
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+}
+
+.panou label {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.panou input {
+  width: 70px;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.panou ul {
+  margin: 0.7rem 0 0 0;
+  padding-left: 1.1rem;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.paginare {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.paginare span {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.paginare button {
+  min-width: 100px;
+}
+
+.paginare button:disabled {
+  opacity: 0.5;
+  cursor: default;
+  transform: none;
+  box-shadow: none;
+}
+
+.filtre-statistici {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.8rem;
+}
+
+.filtre-statistici label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+/* ===== Laboratorul 6 ===== */
+
+.poarta {
+  max-width: 360px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+
+.poarta .subtitlu {
+  color: #4b5563;
+  margin-bottom: 1.6rem;
+}
+
+.taburi {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+.taburi button {
+  flex: 1;
+  background: #f1f1f4;
+  color: #4b5563;
+}
+
+.taburi button.activ {
+  background: #5b3fd9;
+  color: #fff;
+}
+
+.poarta label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.poarta input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 7px;
+  font: inherit;
+}
+
+.poarta button[type='submit'] {
+  width: 100%;
+}
+
+.poarta .indiciu {
+  margin: -0.7rem 0 1rem;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.poarta .eroare {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 7px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 0.9rem;
+}
+
+.poarta .separator {
+  margin: 1.4rem 0 0.8rem;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.poarta button.vizitator {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #c3c7cf;
+  color: #374151;
+}
+
+.poarta .nota {
+  margin-top: 0.7rem;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.bara-cont {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.2rem;
+  padding: 0.6rem 0.8rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  font-size: 0.9rem;
+}
+
+.bara-cont .insigna {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.bara-cont .insigna.cont {
+  background: #ddd6fe;
+  color: #4338ca;
+}
+
+.bara-cont .insigna.vizitator {
+  background: #e5e7eb;
+  color: #4b5563;
+}
+
+.bara-cont .cine {
+  flex: 1;
+  color: #374151;
+}
+
+.bara-cont button {
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.doar-citire {
+  margin-bottom: 1.5rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px dashed #c3c7cf;
+  border-radius: 7px;
+  background: #fafafa;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.card .eticheta {
+  display: inline-block;
+  margin: 1rem 0 0;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #f1f1f4;
+  color: #6b7280;
+  font-size: 0.82rem;
+}
+
+.card.vizitat .eticheta {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.card button.sterge {
+  margin-top: 0.45rem;
+  border: 1px solid #b91c1c;
+  background: #fff;
+  color: #b91c1c;
+}
+
+.card button.sterge:hover {
+  background: #fef2f2;
+  color: #991b1b;
+}

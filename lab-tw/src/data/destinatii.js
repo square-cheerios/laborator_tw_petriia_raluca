@@ -1,8 +1,43 @@
-export const destinatii = [
-  { id: '1', oras: 'Lisabona', tara: 'Portugalia', zile: 4, vizitat: false },
-  { id: '2', oras: 'Cluj-Napoca', tara: 'România', zile: 2, vizitat: true },
-  { id: '3', oras: 'Porto', tara: 'Portugalia', zile: 3, vizitat: false },
-  { id: '4', oras: 'Brașov', tara: 'România', zile: 2, vizitat: true },
-  { id: '5', oras: 'Kyoto', tara: 'Japonia', zile: 6, vizitat: false },
-  { id: '6', oras: 'Tokyo', tara: 'Japonia', zile: 5, vizitat: false },
-]
+const API_URL = 'http://localhost:3001'
+
+export async function getDestinatii() {
+  const response = await fetch(`${API_URL}/destinatii`)
+
+  if (!response.ok) {
+    throw new Error(`Serverul a răspuns cu ${response.status}`)
+  }
+
+  return response.json()
+}
+
+export async function postDestinatie(d) {
+  const response = await fetch(`${API_URL}/destinatii`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(d),
+  })
+
+  if (!response.ok) {
+    throw new Error(`Serverul a răspuns cu ${response.status}`)
+  }
+
+  return response.json()
+}
+
+export async function patchVizitat(id, vizitat) {
+  const response = await fetch(`${API_URL}/destinatii/${id}`, {
+    method: 'PATCH',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({ vizitat }),
+  })
+
+  if (!response.ok) {
+    throw new Error(`Serverul a răspuns cu ${response.status}`)
+  }
+
+  return response.json()
+}

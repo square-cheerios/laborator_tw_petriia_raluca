@@ -3,7 +3,8 @@ import DestinatieCard from './DestinatieCard.jsx'
 export default function ListaDestinatii({
   destinatii,
   onToggle,
-  onDelete,
+  onSterge,
+  autentificat,
 }) {
   if (destinatii.length === 0) {
     return <p className="info">Nu există nicio destinație.</p>
@@ -16,7 +17,8 @@ export default function ListaDestinatii({
           key={destinatie.id}
           destinatie={destinatie}
           onToggle={onToggle}
-          onDelete={onDelete}
+          onSterge={onSterge}
+          autentificat={autentificat}
         />
       ))}
     </div>
